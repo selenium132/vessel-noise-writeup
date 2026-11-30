@@ -1,0 +1,20 @@
+{
+ "mode": "inference_only",
+ "seconds": {
+  "load_model_s": 0.28,
+  "test_features_s": 0.44,
+  "test_predict_s": 0.12
+ },
+ "peak_rss_mb": 226.8,
+ "sha256": "e4d7ccdfa1786bff79b2325bf68c10eb08c96afb8690504153c4d51452bf7c1a",
+ "n_features": 130,
+ "versions": {
+  "python": "3.14.7",
+  "numpy": "2.5.4",
+  "pandas": "3.1.0",
+  "lightgbm": "4.7.0",
+  "sklearn": "1.9.1"
+ },
+ "machine": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+ "lgb_threads": 2
+}

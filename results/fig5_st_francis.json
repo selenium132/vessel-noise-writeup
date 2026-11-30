@@ -1,0 +1,39 @@
+{
+ "held_out_in_training": [
+  "07",
+  "03",
+  "06"
+ ],
+ "other_stations": [
+  "01",
+  "02",
+  "05",
+  "13"
+ ],
+ "n_station07": 1500,
+ "n_other": 13500,
+ "pred_contrib_diff_07_minus_other": {
+  "level": 0.0753889486485768,
+  "temporal": 0.07193463068322065,
+  "spectral": 0.13422021911842394,
+  "excess": 0.051984845045199346
+ },
+ "pred_contrib_diff_total": 0.3335286434954207,
+ "mean_prediction": {
+  "station07": 0.3608568156988565,
+  "other_four": 0.029425015898995734
+ },
+ "band7943hz_median_db": {
+  "station07": 83.54999923706055,
+  "other_four": 58.400001525878906
+ },
+ "spectral_slope_median": {
+  "station07": -7.504130059222944,
+  "other_four": -20.683351703095006
+ },
+ "spectral_frac_low_median": {
+  "station07": 0.3305419153465543,
+  "other_four": 0.8707134040271782
+ },
+ "runtime_s": 389.5
+}

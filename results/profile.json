@@ -1,0 +1,154 @@
+{
+ "test_shape": [
+  1500,
+  376
+ ],
+ "test_windows": 1500,
+ "test_bands_hz": [
+  "31.6",
+  "39.8",
+  "50.1",
+  "63.1",
+  "79.4",
+  "100",
+  "125.9",
+  "158.5",
+  "199.5",
+  "251.2",
+  "316.2",
+  "398.1",
+  "501.2",
+  "631",
+  "794.3",
+  "1000",
+  "1258.9",
+  "1584.9",
+  "1995.3",
+  "2511.9",
+  "3162.3",
+  "3981.1",
+  "5011.9",
+  "6309.6",
+  "7943.3"
+ ],
+ "test_missing_cells": 18350,
+ "test_windows_with_any_missing": 725,
+ "test_level_db_quantiles": {
+  "0.01": 42.5,
+  "0.5": 79.5999984741211,
+  "0.99": 117.30000305175781
+ },
+ "train_sites": {
+  "01_Richards_Bay": {
+   "rows": 1001174,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2017-05-09 00:00:02",
+   "t_last": "2024-05-25 23:59:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 0.984327399632831,
+   "recorders": 3
+  },
+  "02_Durban": {
+   "rows": 44640,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2025-10-28 00:00:00",
+   "t_last": "2025-12-06 23:59:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 1.0,
+   "recorders": 1
+  },
+  "03_Cape_Recife": {
+   "rows": 5928,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2024-03-05 00:00:00",
+   "t_last": "2024-03-23 23:12:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 1.0,
+   "recorders": 1
+  },
+  "04_Bird_Island": {
+   "rows": 47552,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2022-03-21 05:59:58",
+   "t_last": "2024-06-29 23:59:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 0.9993270524899058,
+   "recorders": 2
+  },
+  "05_St_Croix_Island": {
+   "rows": 250717,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2022-04-05 00:00:00",
+   "t_last": "2025-09-20 06:00:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 0.9994814870950115,
+   "recorders": 3
+  },
+  "06_Riy_Banks": {
+   "rows": 4121,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2024-03-05 00:00:00",
+   "t_last": "2024-04-05 23:12:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 1.0,
+   "recorders": 1
+  },
+  "07_St_Francis": {
+   "rows": 169488,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2015-04-21 00:00:00",
+   "t_last": "2018-02-28 14:24:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 0.9999940998772775,
+   "recorders": 1
+  },
+  "09_Fish_Hoek": {
+   "rows": 53767,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2016-09-13 00:00:02",
+   "t_last": "2021-09-28 12:45:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 0.9811408484758309,
+   "recorders": 2
+  },
+  "10_Sea_Point": {
+   "rows": 3660,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2018-10-11 10:00:02",
+   "t_last": "2018-10-13 23:59:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 1.0,
+   "recorders": 1
+  },
+  "13_Saldhana_Bay": {
+   "rows": 134732,
+   "columns": 74,
+   "tol_columns": 62,
+   "common_band_columns_found": 25,
+   "t_first": "2022-03-22 00:00:00",
+   "t_last": "2023-05-29 04:34:00",
+   "share_qc_25band_finite": 1.0,
+   "share_dur_ge55": 0.9997921800314699,
+   "recorders": 2
+  }
+ },
+ "train_rows_total": 1715779
+}

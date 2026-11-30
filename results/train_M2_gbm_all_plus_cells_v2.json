@@ -1,0 +1,16 @@
+{
+ "model": "M2_gbm_all_plus_cells",
+ "n_features": 505,
+ "n_train": 25040,
+ "train_s": 102.7,
+ "test_inference_s": 0.58,
+ "model_bytes": 2151778,
+ "peak_rss_mb": 731.2,
+ "test_pred_mean": 0.3508373523421784,
+ "test_pred_quantiles": [
+  0.0424,
+  0.3054,
+  0.7227
+ ],
+ "real_pred_mean": 0.03101734373386531
+}

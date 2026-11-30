@@ -1,0 +1,20 @@
+{
+ "model": "M1_gbm_all",
+ "sim": "_v2",
+ "weights": "W2",
+ "shrink": 1.0,
+ "snap": 0.0,
+ "n_features": 130,
+ "n_train": 25040,
+ "train_s": 14.4,
+ "test_inference_s": 0.24,
+ "model_bytes": 2506833,
+ "peak_rss_mb": 900.2,
+ "test_pred_mean": 0.3441654960065086,
+ "test_pred_quantiles": [
+  0.0338,
+  0.2942,
+  0.7291
+ ],
+ "real_pred_mean": 0.01903734087315003
+}

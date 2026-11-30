@@ -1,0 +1,30 @@
+{
+ "auc": 0.9300922962962963,
+ "top": {
+  "missing_minutes": 0.0795,
+  "temporal_peak_b20": 0.0723,
+  "temporal_tot_smooth": 0.0552,
+  "level_med_b23": 0.0433,
+  "temporal_peak_b21": 0.0396,
+  "level_med_b24": 0.0324,
+  "temporal_peak_b15": 0.0304,
+  "temporal_tot_peak": 0.0232,
+  "level_med_b20": 0.0216,
+  "level_med_b22": 0.0216,
+  "temporal_peak_b14": 0.0189,
+  "temporal_peak_b11": 0.017
+ },
+ "rho0": 0.6884349573419406,
+ "softthr_0.05_rho0": 0.1845183742464569,
+ "softthr_0.05_rho0-0.05": 0.1925814658097937,
+ "softthr_0.05_mean": 0.12897964007465718,
+ "softthr_0.1_rho0": 0.18946724140597174,
+ "softthr_0.1_rho0-0.05": 0.19635604451435465,
+ "softthr_0.1_mean": 0.09533739010732387,
+ "softthr_0.15_rho0": 0.20083874386018394,
+ "softthr_0.15_rho0-0.05": 0.2062385972549612,
+ "softthr_0.15_mean": 0.06819657226524685,
+ "softthr_0.2_rho0": 0.21549531698485772,
+ "softthr_0.2_rho0-0.05": 0.2194365579991473,
+ "softthr_0.2_mean": 0.04598557314988599
+}

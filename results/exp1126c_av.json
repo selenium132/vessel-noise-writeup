@@ -1,0 +1,9 @@
+{
+ "n_per_class": 1499,
+ "auc_raw": 0.9412,
+ "auc_p10sub": 0.9599,
+ "auc_sddiv": 0.9869,
+ "auc_p10sub_sddiv": 0.9619,
+ "auc_p10sub_lin": 0.9406,
+ "auc_p10sub_lin_sddiv": 0.9627
+}

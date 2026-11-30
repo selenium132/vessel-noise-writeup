@@ -1,0 +1,11 @@
+{
+ "n_test_h1": 750,
+ "n_test_h2": 750,
+ "sim_windows": 4500,
+ "sim_zero_frac": 0.49866666666666665,
+ "sim_y_mean": 0.1761433184146881,
+ "auc_realbg_vs_H2_heldout": 0.9124302222222223,
+ "auc_sim_v3c2_vs_H2": 0.9130973333333334,
+ "auc_realbg_vs_H2_leaky_same_windows": 0.880216,
+ "auc_H1_vs_H2_noisefloor": 0.48722311111111116
+}

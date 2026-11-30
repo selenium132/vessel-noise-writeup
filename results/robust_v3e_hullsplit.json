@@ -1,0 +1,71 @@
+{
+ "hull_check": {
+  "val_test_clips": 153,
+  "hull_overlap_with_train": 124,
+  "hull_held_out_clips": 29,
+  "unique_hulls_total": 178,
+  "unique_hulls_train": 152,
+  "unique_hulls_valtest": 82
+ },
+ "primary": {
+  "REF_W2": {
+   "all": 0.159,
+   "dyn50": 0.1993,
+   "dyn75": 0.2473,
+   "jump75": 0.2262,
+   "worst": 0.2473
+  },
+  "REF_W2_x0.5": {
+   "all": 0.1707,
+   "dyn50": 0.1829,
+   "dyn75": 0.1934,
+   "jump75": 0.1892,
+   "worst": 0.1934
+  },
+  "v1_rel_norm": {
+   "all": 0.1573,
+   "dyn50": 0.1839,
+   "dyn75": 0.2148,
+   "jump75": 0.1801,
+   "worst": 0.2148
+  }
+ },
+ "secondary": {
+  "REF_W2": {
+   "all": 0.1622,
+   "dyn50": 0.2031,
+   "dyn75": 0.255,
+   "jump75": 0.2355,
+   "worst": 0.255
+  },
+  "REF_W2_x0.5": {
+   "all": 0.1768,
+   "dyn50": 0.1857,
+   "dyn75": 0.1982,
+   "jump75": 0.1922,
+   "worst": 0.1982
+  },
+  "v1_rel_norm": {
+   "all": 0.1489,
+   "dyn50": 0.1828,
+   "dyn75": 0.2233,
+   "jump75": 0.1829,
+   "worst": 0.2233
+  }
+ },
+ "prior_regular": {
+  "REF_W2_x0.5_v2": 0.1804,
+  "REF_W2_x0.5_v1": 0.193,
+  "v1_rel_norm_v2": 0.2128,
+  "v1_rel_norm_v1": 0.2072
+ },
+ "ci_rel_norm_minus_ref_dyn75": [
+  0.0077122214945340994,
+  0.03642849508303827
+ ],
+ "ci_rel_norm_minus_ref_all": [
+  -0.019385906668885476,
+  -0.007284009071719427
+ ],
+ "runtime_s": 192.59926390647888
+}

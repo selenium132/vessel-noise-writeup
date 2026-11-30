@@ -1,0 +1,89 @@
+{
+ "train_windows": 25040,
+ "train_unique_bg": 12520,
+ "train_max_windows_per_bg": 2,
+ "train_share_windows_on_reused_bg": 1.0,
+ "train_stations": {
+  "01": 6300,
+  "02": 2100,
+  "03": 638,
+  "04": 2200,
+  "05": 6300,
+  "06": 442,
+  "07": 2100,
+  "09": 420,
+  "10": 340,
+  "13": 4200
+ },
+ "train_station_day_clusters": 967,
+ "train_windows_per_station_day_median": 18.0,
+ "train_windows_per_station_day_max": 192,
+ "train_zero_fraction": 0.2995607028753994,
+ "train_y_mean": 0.2417754953059421,
+ "train_clip_reuse_max": 72,
+ "val_windows": 3000,
+ "val_unique_bg": 3000,
+ "val_max_windows_per_bg": 1,
+ "val_share_windows_on_reused_bg": 0.0,
+ "val_stations": {
+  "01": 768,
+  "02": 262,
+  "03": 86,
+  "04": 275,
+  "05": 741,
+  "06": 53,
+  "07": 242,
+  "09": 50,
+  "10": 41,
+  "13": 482
+ },
+ "val_station_day_clusters": 432,
+ "val_windows_per_station_day_median": 4.0,
+ "val_windows_per_station_day_max": 41,
+ "val_zero_fraction": 0.284,
+ "val_y_mean": 0.24653291692482618,
+ "bg_overlap_train_val": 0,
+ "station_day_overlap_train_val": 15,
+ "bg_pool_windows": 17889,
+ "bg_pool_unique_station_day": 1399,
+ "test_windows": 1500,
+ "test_unique_ids": 1500,
+ "test_observed_minutes_mean": 14.510666666666667,
+ "test_minute1_missing": 624,
+ "test_minute15_missing": 100,
+ "test_minute_vectors_shared_by_2plus_windows": 0,
+ "test_unique_minute_vectors": 21766,
+ "val_minute_vectors_shared_by_2plus_windows": 1,
+ "val_unique_minute_vectors": 42883,
+ "nn_dist_test": {
+  "q05": 4.705671866449808,
+  "q50": 9.34384824363068,
+  "q95": 16.114092883934287
+ },
+ "nn_dist_val": {
+  "q05": 4.386341431083507,
+  "q50": 10.065097597852168,
+  "q95": 19.04411331553825
+ },
+ "gap": {
+  "val_y_mean_unweighted": 0.24653291692482618,
+  "val_y_mean_weighted_65zero": 0.12051190073140944,
+  "val_weighted_rmse_const0.1": 0.24677179551243855,
+  "public_rmse_const0.1": 0.24609999999999999,
+  "MASK_x0.5": {
+   "val_weighted_rmse": 0.14506609461332357,
+   "val_weighted_corr": 0.923341877375204,
+   "public_rmse": 0.198673,
+   "public_implied_corr_rho": 0.6433524601572385,
+   "gap_rmse": 0.05360690538667642
+  },
+  "HUR_x0.5": {
+   "val_weighted_rmse": 0.15984502890921912,
+   "val_weighted_corr": 0.8677771722894321,
+   "public_rmse": 0.19114200000000003,
+   "public_implied_corr_rho": 0.693398933369513,
+   "gap_rmse": 0.03129697109078092
+  },
+  "reading": "The constant 0.1 matches (val 0.2468 vs public 0.2461): the target mean and spread of val and Test agree at 65 % zeros. Models differ: val correlation with y is about 0.9, the public-implied one 0.64-0.69; most of the gap fits a lower correlation on real-background Test windows; a level error adds a smaller part (an affine rescale of the public-implied fit reaches 0.178 to 0.188, results/exp1120_calib.json). Not tested: why the correlation is lower."
+ }
+}

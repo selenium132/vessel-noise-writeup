@@ -1,0 +1,6 @@
+@page{size:A4;margin:13mm 14mm}
+body{font-family:Helvetica,Arial,sans-serif;font-size:8.8pt;line-height:1.28;max-width:none;margin:0;padding:0}
+h1{font-size:15pt;margin:0 0 4pt}h2{font-size:11pt;margin:8pt 0 3pt}p,li{margin:2pt 0}
+table{border-collapse:collapse;font-size:7.8pt}td,th{border:1px solid #999;padding:1.5pt 3pt}
+img{max-width:62%;display:block;margin:3pt auto}figure{margin:2pt 0}code{font-size:8pt}
+img.wide{max-width:100%}
