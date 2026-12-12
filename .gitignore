@@ -4,3 +4,4 @@ data/
 work/
 *.npz
 *.csv
+!results/window_ids/*.csv

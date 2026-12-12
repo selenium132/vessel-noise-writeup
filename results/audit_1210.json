@@ -1,0 +1,112 @@
+{
+ "submission_exp1208_tfmaug55.csv": {
+  "rows": 1500,
+  "cols": [
+   "ID",
+   "share_added_vessel",
+   "score_added_vessel"
+  ],
+  "cols_equal": true,
+  "id_same_order": true,
+  "id_unique": true,
+  "finite": true,
+  "share_min": 0.00040411658119410276,
+  "share_max": 0.4663185893119647,
+  "share_mean": 0.17650441015681947,
+  "in_0_1": true,
+  "score_col_min": 0.00040411658119410276,
+  "score_col_max": 0.4663185893119647
+ },
+ "submission_exp1207c_gru55.csv": {
+  "rows": 1500,
+  "cols": [
+   "ID",
+   "share_added_vessel",
+   "score_added_vessel"
+  ],
+  "cols_equal": true,
+  "id_same_order": true,
+  "id_unique": true,
+  "finite": true,
+  "share_min": 0.00027467793552204967,
+  "share_max": 0.4653688190997912,
+  "share_mean": 0.175281380843031,
+  "in_0_1": true,
+  "score_col_min": 0.00027467793552204967,
+  "score_col_max": 0.4653688190997912
+ },
+ "submission_exp1207_logit_x0.5.csv": {
+  "rows": 1500,
+  "cols": [
+   "ID",
+   "share_added_vessel",
+   "score_added_vessel"
+  ],
+  "cols_equal": true,
+  "id_same_order": true,
+  "id_unique": true,
+  "finite": true,
+  "share_min": 0.008359913033676116,
+  "share_max": 0.4576675650203777,
+  "share_mean": 0.1647140594290776,
+  "in_0_1": true,
+  "score_col_min": 0.008359913033676116,
+  "score_col_max": 0.4576675650203777
+ },
+ "test_ids_equal_sample": true,
+ "metric": {
+  "dyn75_recomputed": 0.18042589267923906,
+  "dyn75_recorded": 0.1804,
+  "all_weighted": 0.1682289755206587,
+  "all_plain_rmse": 0.22810545144216626,
+  "plain_rmse_dyn75_subset": 0.22209142465214254,
+  "n_dyn75": 710,
+  "zero_frac_val": 0.284,
+  "zero_frac_test_implied": 0.65,
+  "y_equals_share_drawn_max_abs": 4.440892098500626e-16,
+  "note": "official: 1-RMSE on share_added_vessel, equal weight per window. Local dyn75 = RMSE over the dyn>q75 windows with zero/non-zero re-weighted to 65/35 (PI=0.65, implied by public score of constant 0.1). Plain RMSE (no re-weighting) is a different number. Added energy is not stored in X, so y cannot be recomputed from the mixed cube; y == share_drawn."
+ },
+ "split": {
+  "val_has_duplicate_bg": 0,
+  "bg_shared_train_val": 0,
+  "train_windows": 25040,
+  "train_unique_bg": 12520,
+  "vtuad_clip_shared_train_val": 0,
+  "val_clips": 153,
+  "train_clips": 356,
+  "stations_val": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "09",
+   "10",
+   "13"
+  ],
+  "stations_train": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "09",
+   "10",
+   "13"
+  ],
+  "folds_cover_all_stations_once": true,
+  "val_rows_unmapped_station": 0,
+  "station_days_on_both_sides": 15,
+  "min_gap_hours_val_start_minus_train_end_per_recorder": {
+   "min": -17819.75,
+   "median": 0.5,
+   "max": 16.0,
+   "n_recorders": 12
+  },
+  "val_windows_overlapping_train_window_in_time_<15min": 0
+ }
+}
